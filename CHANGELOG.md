@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.41
+
+- Update @actual-app/api from 26.11.0 to 26.12.0
+
+
 ## v1.0.40
 
 - Update @actual-app/api from 26.10.0 to 26.11.0
